@@ -23,7 +23,11 @@ class Homepage extends StatelessWidget {
         centerTitle: true,
         elevation: 0,
       ),
-      body: Column(children: [for (var tune in tunes) TunesItems(tunes: tune)]),
+      body: Column(
+        children: [
+          for (var tune in tunes) Expanded(child: TunesItems(tunes: tune)),
+        ],
+      ),
     );
   }
 }
