@@ -13,11 +13,7 @@ class TunesItems extends StatelessWidget {
       onTap: () {
         AudioPlayer().play(AssetSource(tunes.sund));
       },
-      child: Container(
-        height: 100,
-        width: double.infinity,
-        color: Color(tunes.color.value),
-      ),
+      child: Container(width: double.infinity, color: Color(tunes.color.value)),
     );
   }
 }
